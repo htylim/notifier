@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+
+# Secrets and local state. Never commit them.
+# The real config lives in ~/.config/notifier/, outside this repo.
+config.toml
+*.seed
+*.db
+*.db-wal
+*.db-shm
